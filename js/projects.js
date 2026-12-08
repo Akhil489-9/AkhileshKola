@@ -1,13 +1,33 @@
-// All portfolio content lives here. To add a project, copy an entry and edit it.
-// Rule: describe the work only — never client, brand, venue or employer names.
+// All portfolio content lives here. To add a job, copy an entry and edit it.
 //
-// Images decide which page a project appears on:
-//   kind "photo"   -> Built work page (index.html)   — finished, polished photos only
-//   kind "drawing" -> Drawings page (drawings.html)  — shop drawings, title block removed
-//   kind "model"   -> Drawings page                  — 3D CAD models
-// A project with no images of a page's kind is simply not shown on that page.
-// category: "Architectural Millwork" | "Trade Show Booths" | "Stages & Scenic" | "Retail Fixtures"
+// Image kinds decide where each image shows:
+//   "photo"   finished-job photo        -> profile page (index.html)
+//   "render"  3D render / iso view      -> profile page, for jobs without site photos
+//   "drawing" shop-drawing sheet (title block blurred) -> drawings page (drawings.html)
+//   "model"   3D CAD model screenshot   -> drawings page
+// Every job on the profile page gets a "See detailed drawings" button that jumps to
+// drawings.html#<id>, so give each job at least one drawing or model.
+// category: "Architectural Millwork" | "Retail Fixtures" | "Experiential" | "Trade Show Booths" | "Stages & Scenic"
 window.PROJECTS = [
+  {
+    id: "tech-campus",
+    title: "Tech Campus Collaboration Booths",
+    category: "Architectural Millwork",
+    year: 2024,
+    role: "Project design & detailing",
+    scope: "Eight curved, multi-level collaboration booths across six office floors",
+    software: ["SolidWorks", "Microvellum", "SWOOD"],
+    summary:
+      "Sweeping U-shaped booths with built-in cubbies, terrazzo table tops and fluted wood " +
+      "cladding, split into curved modules that travel through a working office tower and " +
+      "lock together on site.",
+    images: [
+      { src: "img/campus-booth.jpg", alt: "Two-tier oval collaboration booth with vertical wood slat cladding", kind: "photo" },
+      { src: "img/dwg-collab-1.jpg", alt: "Title sheet: isometric view of the collaboration booth", kind: "drawing" },
+      { src: "img/dwg-collab-2.jpg", alt: "Plan view with module breaks and section markers", kind: "drawing" },
+      { src: "img/dwg-collab-3.jpg", alt: "Sections through seating, steps and table supports", kind: "drawing" },
+    ],
+  },
   {
     id: "feature-cube-wall",
     title: "Illuminated Cube Feature Wall",
@@ -15,12 +35,15 @@ window.PROJECTS = [
     year: 2022,
     role: "Detailing & CNC programming",
     scope: "Two-storey staggered cube wall with concealed LED lighting and planters",
-    software: ["Microvellum", "AutoCAD"],
+    software: ["SolidWorks", "Microvellum", "AutoCAD"],
     summary:
       "A floor-to-ceiling wall of offset back-lit cubes with planter pockets and a flush " +
       "storage base, built as modular boxes so it could be lifted into place and aligned fast.",
     images: [
       { src: "img/feature-cube-wall.jpg", alt: "Wall of staggered white back-lit cubes with trailing plants", kind: "photo" },
+      { src: "img/dwg-cubewall-1.jpg", alt: "Overview isometrics of the sales-centre room with cube walls and ceiling joists", kind: "drawing" },
+      { src: "img/dwg-cubewall-2.jpg", alt: "3D view of the full room with wall panels, banquette and structure", kind: "drawing" },
+      { src: "img/dwg-cubewall-3.jpg", alt: "Left wall elevation showing the staggered cube layout", kind: "drawing" },
     ],
   },
   {
@@ -29,7 +52,7 @@ window.PROJECTS = [
     category: "Retail Fixtures",
     year: 2022,
     role: "Detailing & CNC programming",
-    scope: "Lattice ceiling, curved immersive pod, oak counters and framed display walls",
+    scope: "Lattice ceiling, curved immersive pod, screen units and framed display walls",
     software: ["SolidWorks", "SWOOD", "AutoCAD"],
     summary:
       "A woven wood lattice ceiling that flows down the walls, a curved immersive projection " +
@@ -38,6 +61,9 @@ window.PROJECTS = [
       { src: "img/experience-pod-2.jpg", alt: "Curved oak immersive pod glowing with projected stars under a lattice ceiling", kind: "photo" },
       { src: "img/experience-lattice.jpg", alt: "Woven wood lattice ceiling over a curved pod and oak counter", kind: "photo" },
       { src: "img/experience-mars-wall.jpg", alt: "Framed moss wall surrounding a wide LED screen with a VR station", kind: "photo" },
+      { src: "img/dwg-experience-1.jpg", alt: "Screen unit cabinets with transparent OLED screens, finish schedule", kind: "drawing" },
+      { src: "img/dwg-experience-2.jpg", alt: "Screen unit details: blocking, cabinet doors and sections", kind: "drawing" },
+      { src: "img/dwg-experience-3.jpg", alt: "Sliding wall hanger and floor track connection details", kind: "drawing" },
     ],
   },
   {
@@ -53,6 +79,7 @@ window.PROJECTS = [
       "routed face panel and embedded light-up targets, designed to tour between events.",
     images: [
       { src: "img/reaction-wall.jpg", alt: "Freestanding game wall with a gold tube frame and round light-up targets", kind: "photo" },
+      { src: "img/dwg-reaction-1.jpg", alt: "CNC-cut decorative logo panel with top, front and 3D views", kind: "drawing" },
     ],
   },
   {
@@ -61,13 +88,17 @@ window.PROJECTS = [
     category: "Experiential",
     year: 2023,
     role: "Detailing & CNC programming",
-    scope: "Nested arch arcade, illuminated star and counters for a seasonal installation",
+    scope: "Nested arch arcade, check-in structure, illuminated star and podiums",
     software: ["SolidWorks", "SWOOD"],
     summary:
-      "A tunnel of nested printed arches leading to a photo set, crowned with a lit star — " +
+      "A tunnel of nested printed arches leading to a photo set, crowned with a lit star and " +
       "designed to install overnight in a busy public concourse.",
     images: [
       { src: "img/holiday-arcade.jpg", alt: "Tunnel of decorative arches on a red carpet under an illuminated star", kind: "photo" },
+      { src: "img/holiday-arches-side.jpg", alt: "Row of lit arches with garland and string lights along a mall concourse", kind: "photo" },
+      { src: "img/dwg-holiday-1.jpg", alt: "Exploded and isometric views of the arch booth structure", kind: "drawing" },
+      { src: "img/dwg-holiday-2.jpg", alt: "Check-in structure elevations with star toppers", kind: "drawing" },
+      { src: "img/dwg-holiday-3.jpg", alt: "Exploded column assembly with laminated edges", kind: "drawing" },
     ],
   },
   {
@@ -76,20 +107,23 @@ window.PROJECTS = [
     category: "Trade Show Booths",
     year: 2023,
     role: "Detailing & CNC programming",
-    scope: "Stone-finish portal booth with lit shelving and an oak cash desk",
+    scope: "Freestanding pop-up with lit shelving, curved walls and an oak cash desk",
     software: ["SolidWorks", "Microvellum"],
     summary:
       "A freestanding stone-finish portal with back-lit oak shelving, steel display frames and " +
       "a solid oak desk, built in sections to go up overnight on a live retail floor.",
     images: [
       { src: "img/luxury-popup.jpg", alt: "Stone-finish pop-up booth with lit oak shelves and an oak desk", kind: "photo" },
+      { src: "img/dwg-popup-1.jpg", alt: "Isometric of a round pop-up with curved shelving and finish schedule", kind: "drawing" },
+      { src: "img/dwg-popup-2.jpg", alt: "Plan, isometric and elevations of the round pop-up", kind: "drawing" },
+      { src: "img/dwg-popup-3.jpg", alt: "Shelving elevation, steel supports and LED wiring detail", kind: "drawing" },
     ],
   },
   {
     id: "window-display",
     title: "Concentric Ring Window Display",
     category: "Retail Fixtures",
-    year: 2022,
+    year: 2023,
     role: "Detailing & CNC programming",
     scope: "Layered ring portal with an illuminated globe for a flagship store window",
     software: ["SolidWorks", "SWOOD"],
@@ -98,6 +132,7 @@ window.PROJECTS = [
       "through the layers to pull people toward the window.",
     images: [
       { src: "img/window-display.jpg", alt: "Store window with concentric green rings framing an illuminated globe", kind: "photo" },
+      { src: "img/dwg-window-1.jpg", alt: "Window graphic layout and ring section with dimensions", kind: "drawing" },
     ],
   },
   {
@@ -112,9 +147,10 @@ window.PROJECTS = [
       "Full 3D models of two hotel lobbies and an upper-floor fitness and wellness area, " +
       "modelled panel by panel so every part could be cut and installed in sequence.",
     images: [
-      { src: "img/hotel-lobby-model.jpg", alt: "Exploded 3D model of a hotel lobby with feature walls and trellis ceiling", kind: "model" },
+      { src: "img/hotel-lobby-model.jpg", alt: "Exploded 3D model of a hotel lobby with feature walls and trellis ceiling", kind: "render" },
       { src: "img/hotel-ceiling-trellis.jpg", alt: "Plan view of a slatted wood trellis ceiling around a square opening", kind: "model" },
       { src: "img/hotel-ceiling-panels.jpg", alt: "3D model of perforated acoustic ceiling panels over a fitness room", kind: "model" },
+      { src: "img/dwg-hotel-1.jpg", alt: "Steel bracket and angle assemblies for the ceiling grid", kind: "drawing" },
     ],
   },
   {
@@ -129,9 +165,10 @@ window.PROJECTS = [
       "An accessible circular demo platform with a millwork ramp, metal handrail and anti-slip " +
       "details, alongside freestanding towers housing 98-inch screens with concealed ventilation.",
     images: [
-      { src: "img/booth-ramp-iso.jpg", alt: "Isometric shop drawing of a circular platform with ramp and handrail", kind: "drawing" },
-      { src: "img/booth-ramp-framing.jpg", alt: "Framing plan of the circular platform and ramp substructure", kind: "drawing" },
-      { src: "img/booth-monitor-towers.jpg", alt: "Shop drawing of single and double-sided monitor towers", kind: "drawing" },
+      { src: "img/render-ramp.jpg", alt: "Isometric of a circular platform with ramp and handrail", kind: "render" },
+      { src: "img/dwg-ramp-1.jpg", alt: "Handrail ramp isometric views with notes", kind: "drawing" },
+      { src: "img/dwg-ramp-2.jpg", alt: "Framing plan of the circular platform and ramp substructure", kind: "drawing" },
+      { src: "img/dwg-ramp-3.jpg", alt: "Single and double-sided monitor towers", kind: "drawing" },
     ],
   },
   {
@@ -146,7 +183,8 @@ window.PROJECTS = [
       "Freestanding arched demo stations built from flat ply panels and a bent-wood arch, " +
       "fully dimensioned and exploded for the shop floor.",
     images: [
-      { src: "img/booth-arch-exploded.jpg", alt: "Exploded shop drawing of an arched demo station with material callouts", kind: "drawing" },
+      { src: "img/render-arches.jpg", alt: "Isometric and exploded views of an arched demo station", kind: "render" },
+      { src: "img/dwg-arches-1.jpg", alt: "Exploded arch with material callouts, front and side views", kind: "drawing" },
     ],
   },
   {
@@ -161,35 +199,9 @@ window.PROJECTS = [
       "Main stage for a large live event: a modular deck with a thrust and stairs, and a " +
       "framed fabric hero wall secured to truss, exploded down to every frame and connector.",
     images: [
-      { src: "img/stage-main-iso.jpg", alt: "Isometric drawing of a large stage deck with a hero wall", kind: "drawing" },
-      { src: "img/stage-panel-frame.jpg", alt: "Exploded drawing of the hero wall frame panels and connectors", kind: "drawing" },
+      { src: "img/render-stage.jpg", alt: "Isometric of a large stage deck with a hero wall", kind: "render" },
+      { src: "img/dwg-stage-1.jpg", alt: "Main stage isometric with deck and hero wall notes", kind: "drawing" },
+      { src: "img/dwg-stage-2.jpg", alt: "Exploded hero wall frame panels with parts list", kind: "drawing" },
     ],
-  },
-  // Waiting for images — hidden until photos or drawings are added.
-  {
-    id: "stadium-torch",
-    title: "Stadium Monument Torch",
-    category: "Architectural Millwork",
-    year: null,
-    role: "Detailing & CNC programming",
-    scope: "Illuminated landmark torch structure for a major stadium",
-    software: ["SolidWorks", "AutoCAD"],
-    summary:
-      "A large-scale illuminated torch built as the centrepiece of a professional stadium, " +
-      "with complex curved geometry broken down into buildable, CNC-cut components.",
-    images: [],
-  },
-  {
-    id: "landmark-tower",
-    title: "Landmark Tower Observation Decks",
-    category: "Architectural Millwork",
-    year: null,
-    role: "Detailing",
-    scope: "Ceiling structures and finishes for observation-deck levels",
-    software: ["SolidWorks", "AutoCAD"],
-    summary:
-      "Ceiling structures for the observation levels of a national landmark tower: curved, " +
-      "segmented assemblies detailed to fit an existing circular structure.",
-    images: [],
   },
 ];

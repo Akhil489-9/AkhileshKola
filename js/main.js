@@ -46,6 +46,7 @@
   }
 
   // Project sections
+  const onPhotosPage = kinds.includes("photo");
   const shown = projects
     .map((p) => ({ ...p, images: p.images.filter((i) => kinds.includes(i.kind)) }))
     .filter((p) => p.images.length);
@@ -65,19 +66,35 @@
           });
           const chips = el("ul", { class: "chips", "aria-label": "Software" },
             p.software.map((s) => el("li", { text: s })));
-          return el("article", { class: "project", id: p.id }, [
-            el("h3", { text: p.title }),
-            el("p", { class: "meta", text: [p.role, p.year].filter(Boolean).join(", ") }),
-            el("p", { class: "summary", text: p.summary }),
-            chips,
-            shots,
-          ]);
+          // Cross-links: photos page -> this job's drawings; drawings page -> back to its photos.
+          const full = projects.find((q) => q.id === p.id);
+          const hasDrawings = full.images.some((i) => i.kind === "drawing" || i.kind === "model");
+          const hasPhotos = full.images.some((i) => i.kind === "photo" || i.kind === "render");
+          let jump = null;
+          if (onPhotosPage && hasDrawings) {
+            jump = el("a", { class: "btn drawings-link", href: `drawings.html#${p.id}`, text: "See detailed drawings" });
+          } else if (!onPhotosPage && hasPhotos) {
+            jump = el("a", { class: "more back-link", href: `index.html#${p.id}`, text: "Back to finished photos" });
+          }
+          const body = onPhotosPage
+            ? [el("h3", { text: p.title }), el("p", { class: "meta", text: [p.role, p.year].filter(Boolean).join(", ") }),
+               el("p", { class: "summary", text: p.summary }), shots, jump]
+            : [el("h3", { text: p.title }), el("p", { class: "meta", text: [p.role, p.year].filter(Boolean).join(", ") }),
+               el("p", { class: "summary", text: p.summary }), chips, jump, shots];
+          return el("article", { class: "project", id: p.id }, body);
         }),
     );
   }
 
   if (listEl) {
     render(null);
+    // Sections are built here, after the browser tried to follow #job-id, so jump now.
+    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) {
+      const jump = () => target.scrollIntoView({ block: "start", behavior: "instant" });
+      requestAnimationFrame(jump);
+      window.addEventListener("load", jump, { once: true }); // again once images settle
+    }
     if (filterEl) {
       const all = ["All software", ...new Set(shown.flatMap((p) => p.software))];
       all.forEach((label, i) => {

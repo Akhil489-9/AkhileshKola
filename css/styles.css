@@ -158,7 +158,6 @@ h3 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 .4rem; font-variation-set
 @media (max-width: 760px) {
   .hero .wrap, .feature { grid-template-columns: 1fr; }
   .feature:nth-child(even) .feature-media { order: 0; }
-  .site-nav a:not(:last-child) { display: none; }
 }
 
 /* Profile header */
@@ -189,3 +188,21 @@ h3 { font-size: 1.35rem; line-height: 1.2; margin: 0 0 .4rem; font-variation-set
 .page-title { font-size: clamp(2.6rem, 7vw, 5rem); line-height: .95; margin: 0 0 1rem; font-variation-settings: "wdth" 62; font-weight: 800; }
 section.first { border-top: 0; }
 .edu-title { margin-top: 2.5rem; }
+
+/* Pinned header: contact actions always one click away */
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(36, 39, 44, .96);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.site-header .wrap { gap: clamp(.6rem, 2vw, 1.5rem); }
+.site-nav { margin-left: auto; }
+.header-actions { display: flex; gap: .5rem; flex: none; }
+.btn.small { padding: .45rem .85rem; font-size: .92rem; }
+.site-nav a[aria-current="page"] { color: var(--birch); }
+.project, [id] { scroll-margin-top: 84px; }
+.drawings-link { margin-top: 1.2rem; }
+.back-link { display: inline-block; margin: .4rem 0 0; }
+.shots img.render { object-fit: contain; background: #fff; }
+@media (max-width: 760px) {
+  .site-nav { display: none; }
+  .header-actions { margin-left: auto; }
+  .brand { font-size: 1rem; }
+}
