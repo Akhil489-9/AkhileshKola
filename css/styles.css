@@ -220,3 +220,12 @@ section.first { border-top: 0; }
 
 /* Let a short tab still scroll its title to just under the pinned bars */
 #job-tabs ~ #projects { min-height: calc(100vh - 150px); }
+
+/* "What I work on": text cards (no photos, so no photo repeats on the page) */
+.areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(16px, 2.5vw, 28px); }
+.area { display: flex; flex-direction: column; gap: .6rem; padding: 1.4rem; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; }
+.area p { margin: 0; color: var(--muted); flex: 1; }
+.area .drawings-link { align-self: flex-start; margin-top: .6rem; }
+/* One look for every "See detailed drawings" button */
+.drawings-link { display: inline-block; white-space: nowrap; }
