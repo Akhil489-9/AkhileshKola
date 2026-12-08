@@ -67,19 +67,28 @@ window.PROJECTS = [
     ],
   },
   {
-    id: "reaction-wall",
-    title: "Interactive Reaction-Game Wall",
+    id: "f1-brand-activation",
+    title: "F1 Airport Brand Activation",
     category: "Experiential",
     year: 2023,
-    role: "Detailing & CNC programming",
-    scope: "Freestanding brand-activation game with a bent-tube steel frame and light-up targets",
+    role: "Detailing, shop drawings & CNC programming",
+    scope: "Round airport kiosk with a wave lattice wall, reaction-game wall, lit bottle sign and curved shelving",
     software: ["SolidWorks", "SWOOD"],
     summary:
-      "A freestanding reaction-time game for a brand activation: bent and welded tube frame, " +
-      "routed face panel and embedded light-up targets, designed to tour between events.",
+      "A circular brand activation for a major airport during race week: a sculpted wave " +
+      "lattice wall, a bent-tube reaction-time game for visitors, a back-lit bottle sign, " +
+      "curved product shelving and a CNC-cut logo, all built to install overnight in a live terminal.",
     images: [
-      { src: "img/reaction-wall.jpg", alt: "Freestanding game wall with a gold tube frame and round light-up targets", kind: "photo" },
-      { src: "img/dwg-reaction-1.jpg", alt: "CNC-cut decorative logo panel with top, front and 3D views", kind: "drawing" },
+      { src: "img/activation-booth.jpg", alt: "Round white kiosk with a checkered wall, gold logo and reaction-game wall", kind: "photo" },
+      { src: "img/activation-lattice.jpg", alt: "Wave lattice wall behind a lit bottle-shaped sign", kind: "photo" },
+      { src: "img/activation-kiosk.jpg", alt: "Kiosk front with display screen, gold trim and curved lattice", kind: "photo" },
+      { src: "img/dwg-activation-1.jpg", alt: "Floor plan of the round kiosk with ramps and entrances", kind: "drawing" },
+      { src: "img/dwg-activation-2.jpg", alt: "3D views of the bottle sign and curved game wall", kind: "drawing" },
+      { src: "img/dwg-activation-3.jpg", alt: "Front elevation of the reaction-game wall with target layout", kind: "drawing" },
+      { src: "img/dwg-activation-4.jpg", alt: "Bottle sign detail with LED edge lighting", kind: "drawing" },
+      { src: "img/dwg-activation-5.jpg", alt: "Curved wall frame details, elevations and sections", kind: "drawing" },
+      { src: "img/dwg-activation-6.jpg", alt: "Curved shelving parts with top and iso views", kind: "drawing" },
+      { src: "img/dwg-activation-7.jpg", alt: "Layered CNC-cut logo assembly with exploded view", kind: "drawing" },
     ],
   },
   {
