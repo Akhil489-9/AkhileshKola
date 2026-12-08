@@ -206,3 +206,17 @@ section.first { border-top: 0; }
   .header-actions { margin-left: auto; }
   .brand { font-size: 1rem; }
 }
+
+/* Drawings page: one tab per job */
+.job-tabs { position: sticky; top: 64px; z-index: 10; display: flex; gap: .5rem; overflow-x: auto;
+  padding: .8rem 0; margin: 0 0 2rem; background: var(--graphite); border-bottom: 1px solid var(--line);
+  scrollbar-width: thin; }
+.job-tabs .tab { flex: none; text-decoration: none; padding: .45rem .95rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); font-size: .92rem; white-space: nowrap; }
+.job-tabs .tab:hover { color: var(--birch); border-color: var(--muted); }
+.job-tabs .tab[aria-selected="true"] { background: var(--brass); border-color: var(--brass); color: var(--graphite); font-weight: 600; }
+.project[hidden] { display: none; }
+#job-tabs { scroll-margin-top: 64px; }
+
+/* Let a short tab still scroll its title to just under the pinned bars */
+#job-tabs ~ #projects { min-height: calc(100vh - 150px); }
