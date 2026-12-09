@@ -48,7 +48,8 @@
   // Project sections
   const onPhotosPage = kinds.includes("photo");
   const shown = projects
-    .map((p) => ({ ...p, images: p.images.filter((i) => kinds.includes(i.kind)) }))
+    .map((p) => ({ ...p, images: p.images.filter((i) => kinds.includes(i.kind)
+      || (!onPhotosPage && p.photosOnDrawings && i.kind === "photo")) }))
     .filter((p) => p.images.length);
 
   function buildArticle(p) {
