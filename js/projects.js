@@ -182,17 +182,21 @@ window.PROJECTS = [
   },
   {
     id: "demo-arches",
-    title: "Arched Demo Stations",
+    title: "Tech Conference Booth & Demo Arches",
     category: "Trade Show Booths",
     year: 2026,
     role: "Production design & shop drawings",
-    scope: "Arched demo walls with edge lighting and bent-ply tops",
+    scope: "Island booth with a curved feature wall, edge-lit arched demo stations and a neon-framed lounge",
     software: ["SolidWorks"],
     summary:
-      "Freestanding arched demo stations built from flat ply panels and a bent-wood arch, " +
-      "fully dimensioned and exploded for the shop floor.",
+      "An island booth for a major tech conference: a curved stone-finish feature wall with a back-lit " +
+      "logo and large display, edge-lit arched demo stations built from flat ply panels and a bent-wood " +
+      "arch, a neon-framed lounge and a round planter seat, all detailed for fast show-floor install.",
     images: [
-      { src: "img/render-arches.jpg", alt: "Isometric and exploded views of an arched demo station", kind: "render" },
+      { src: "img/booth-lounge.jpg", alt: "Curved stone-finish feature wall with back-lit logo, display and lounge seating", kind: "photo" },
+      { src: "img/booth-arch-wall.jpg", alt: "Edge-lit arched demo station with screen, beside a neon-framed lounge", kind: "photo" },
+      { src: "img/dwg-arches-2.jpg", alt: "Demo station construction: top, iso, front and side views with edge lighting", kind: "drawing" },
+      { src: "img/dwg-arches-3.jpg", alt: "Demo-A wall panel construction with dimensions", kind: "drawing" },
       { src: "img/dwg-arches-1.jpg", alt: "Exploded arch with material callouts, front and side views", kind: "drawing" },
     ],
   },
