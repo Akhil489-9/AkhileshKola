@@ -70,8 +70,6 @@
     let jump = null;
     if (onPhotosPage && hasDrawings) {
       jump = el("a", { class: "btn drawings-link", href: `drawings.html#${p.id}`, text: "See detailed drawings" });
-    } else if (!onPhotosPage && hasPhotos) {
-      jump = el("a", { class: "more back-link", href: `index.html#${p.id}`, text: "Back to finished photos" });
     }
     const head = [el("h3", { text: p.title }),
       el("p", { class: "meta", text: [p.role, p.year].filter(Boolean).join(", ") }),
@@ -107,11 +105,14 @@
         tabs.forEach((t) => t.setAttribute("aria-selected", String(t.getAttribute("aria-controls") === pick)));
         const active = tabs.find((t) => t.getAttribute("aria-controls") === pick);
         active.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" });
+        const back = document.getElementById("back-to-photos");
+        if (back) back.href = `index.html#${pick}`;
         if (scroll) {
           // Put the job's title just below the pinned header + tab bar.
           const article = articles.find((a) => a.id === pick);
           const header = document.querySelector(".site-header");
-          const offset = (header ? header.offsetHeight : 0) + tabsEl.offsetHeight + 12;
+          const bar = document.getElementById("tabbar") || tabsEl;
+          const offset = (header ? header.offsetHeight : 0) + bar.offsetHeight + 12;
           const y = article.getBoundingClientRect().top + window.scrollY - offset;
           window.scrollTo({ top: Math.max(0, y), behavior: "instant" });
         }
