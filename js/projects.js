@@ -186,7 +186,7 @@ window.PROJECTS = [
     category: "Trade Show Booths",
     year: 2026,
     role: "Production design & shop drawings",
-    scope: "Island booth with a curved feature wall, edge-lit arched demo stations and a neon-framed lounge",
+    scope: "40 x 40 island booth: curved feature wall, edge-lit arched TV walls and demo stations, post-and-beam lounge",
     software: ["SolidWorks"],
     summary:
       "An island booth for a major tech conference: a curved stone-finish feature wall with a back-lit " +
@@ -195,9 +195,14 @@ window.PROJECTS = [
     images: [
       { src: "img/booth-lounge.jpg", alt: "Curved stone-finish feature wall with back-lit logo, display and lounge seating", kind: "photo" },
       { src: "img/booth-arch-wall.jpg", alt: "Edge-lit arched demo station with screen, beside a neon-framed lounge", kind: "photo" },
-      { src: "img/dwg-arches-2.jpg", alt: "Demo station construction: top, iso, front and side views with edge lighting", kind: "drawing" },
-      { src: "img/dwg-arches-3.jpg", alt: "Demo-A wall panel construction with dimensions", kind: "drawing" },
-      { src: "img/dwg-arches-1.jpg", alt: "Exploded arch with material callouts, front and side views", kind: "drawing" },
+      { src: "img/dwg-booth-1.jpg", alt: "Booth overview: four isometric views with structure, millwork and lighting callouts", kind: "drawing" },
+      { src: "img/dwg-booth-2.jpg", alt: "40 x 40 booth floor plan with curved walls, counters and seating", kind: "drawing" },
+      { src: "img/dwg-booth-3.jpg", alt: "Arched TV wall assembly: plan, front, side and exploded views with edge lighting", kind: "drawing" },
+      { src: "img/dwg-booth-4.jpg", alt: "Arched TV wall construction: bender-board curve, section and exploded ribs", kind: "drawing" },
+      { src: "img/dwg-booth-5.jpg", alt: "Curved panel wall with frame posts and connection details", kind: "drawing" },
+      { src: "img/dwg-booth-6.jpg", alt: "Post-and-beam frame structure with typical edge lighting detail", kind: "drawing" },
+      { src: "img/dwg-booth-7.jpg", alt: "Demo station construction: top, iso, front and side views", kind: "drawing" },
+      { src: "img/dwg-booth-8.jpg", alt: "Demo station arch: exploded ply and bent-wood parts with callouts", kind: "drawing" },
     ],
   },
   {
