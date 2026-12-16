@@ -90,6 +90,36 @@ window.PROJECTS = [
     ],
   },
   {
+    id: "collectibles-store",
+    photosOnDrawings: true,
+    title: "Collectibles Retail Store Fit-out",
+    category: "Retail Fixtures",
+    year: 2026,
+    role: "Production design & shop drawings",
+    scope: "Full store: wall shelving, gondolas, round displays, pedestals, cash desk, AV wall and hanging signs",
+    software: ["SolidWorks"],
+    summary:
+      "A complete fit-out for a long-format collectibles and hobby store: modular wall shelving in " +
+      "themed configurations, gondolas with acrylic display tops, tiered round displays, statue " +
+      "pedestals, a POS cash desk, an AV feature wall and illuminated hanging signs, all detailed " +
+      "as one coordinated package.",
+    images: [
+      { src: "img/render-store.jpg", alt: "Storefront elevation with sign, round display and cash desk", kind: "render" },
+      { src: "img/dwg-store-01.jpg", alt: "Overall store isometric with fixture callouts", kind: "drawing" },
+      { src: "img/dwg-store-02.jpg", alt: "Store isometric from the entrance", kind: "drawing" },
+      { src: "img/dwg-store-03.jpg", alt: "Store floor plan with fixture schedule", kind: "drawing" },
+      { src: "img/dwg-store-04.jpg", alt: "Storefront elevation", kind: "drawing" },
+      { src: "img/dwg-store-05.jpg", alt: "Wall shelving unit with header and kick", kind: "drawing" },
+      { src: "img/dwg-store-06.jpg", alt: "Left and right wall shelving configurations", kind: "drawing" },
+      { src: "img/dwg-store-07.jpg", alt: "Round tiered display with sign", kind: "drawing" },
+      { src: "img/dwg-store-08.jpg", alt: "Gondola with acrylic display top", kind: "drawing" },
+      { src: "img/dwg-store-09.jpg", alt: "Statue pedestal", kind: "drawing" },
+      { src: "img/dwg-store-10.jpg", alt: "Cash desk with POS stations", kind: "drawing" },
+      { src: "img/dwg-store-11.jpg", alt: "AV wall with screen and graphics", kind: "drawing" },
+      { src: "img/dwg-store-12.jpg", alt: "Illuminated hanging sign", kind: "drawing" },
+    ],
+  },
+  {
     id: "f1-brand-activation",
     photosOnDrawings: true,
     title: "F1 Airport Brand Activation",
