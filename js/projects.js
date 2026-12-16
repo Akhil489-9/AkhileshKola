@@ -104,7 +104,10 @@ window.PROJECTS = [
       "pedestals, a POS cash desk, an AV feature wall and illuminated hanging signs, all detailed " +
       "as one coordinated package.",
     images: [
-      { src: "img/render-store.jpg", alt: "Storefront elevation with sign, round display and cash desk", kind: "render" },
+      { src: "img/store-front.jpg", alt: "Store entrance with mascots, character statues and lit shelving walls inside", kind: "photo" },
+      { src: "img/store-shelving-wall.jpg", alt: "Long run of white wall shelving with lit header graphics and display cases", kind: "photo" },
+      { src: "img/store-hobby-wall.jpg", alt: "Hobby wall shelving with lit header, glass display shelves and lockable drawers", kind: "photo" },
+      { src: "img/store-gondola-desk.jpg", alt: "Cash desk, slatwall gondola with acrylic top and bold striped feature wall", kind: "photo" },
       { src: "img/dwg-store-01.jpg", alt: "Overall store isometric with fixture callouts", kind: "drawing" },
       { src: "img/dwg-store-02.jpg", alt: "Store isometric from the entrance", kind: "drawing" },
       { src: "img/dwg-store-03.jpg", alt: "Store floor plan with fixture schedule", kind: "drawing" },
