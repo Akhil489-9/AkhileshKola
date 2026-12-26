@@ -3,20 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Akhilesh Kola, Project & Production Designer</title>
+  <title>Akhilesh Kola, Project &amp; Production Designer</title>
   <meta name="description" content="Akhilesh Kola: project and production designer who came up from the shop floor. Manufacturing-ready detailing for architectural millwork, store fixtures, trade show exhibits and experiential builds.">
+  <script>
+    (function () {
+      var path = location.pathname;
+      if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) path += "/";
+      var base = path.replace(/\/[^/]*$/, "/");
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-show="photo render">
+<body data-page="profile">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">Akhilesh Kola</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="index.html" aria-current="page">Profile</a>
-        <a href="drawings.html">Drawings</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AK</span>
+        <span>
+          <strong>Akhilesh Kola</strong>
+          <small>CNC floor to design desk</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html#work">Finished jobs</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#engage">Work with me</a>
       </nav>
       <div class="header-actions">
         <a class="btn small" href="resume/Akhilesh-Kola-Resume.pdf" download>Resume</a>
@@ -25,22 +46,21 @@
     </div>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
-        <div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span>SPEC-01</span> Project &amp; Production Designer · Ontario, Canada</p>
           <div class="person">
-            <!-- Drop a square headshot at img/profile.jpg; initials show until then. -->
-            <img class="avatar" src="img/profile.jpg" alt="Black-and-white portrait of Akhilesh Kola" width="800" height="800"
-                 onerror="this.outerHTML='<span class=&quot;avatar initials&quot; aria-hidden=&quot;true&quot;>AK</span>'">
+            <img class="avatar" src="img/profile.jpg" alt="Black-and-white portrait of Akhilesh Kola" width="800" height="800">
             <div>
               <p class="person-name">Akhilesh Kola</p>
               <p class="person-meta">Ontario, Canada</p>
             </div>
           </div>
-          <h1 id="headline">Project &amp; Production Designer</h1>
-          <div class="dim">
-            <span class="dim-line" aria-hidden="true"><i></i><i></i></span>
+          <h1 id="headline">Precision detailing, from the machine to the drawing.</h1>
+          <div class="dim" aria-hidden="true">
+            <span class="dim-line"><i></i><i></i></span>
             <p>from CNC floor to design desk</p>
           </div>
           <p class="intro">9+ years of industry experience in architectural millwork, store fixtures, trade show
@@ -48,84 +68,97 @@
             production designer. Working alongside cabinet makers, assemblers and woodshop foremen taught me how
             things are really built, so every drawing I hand off is cut-ready for the CNC, workable for the wood and
             metal shops, and right the first time on site.</p>
+          <div class="hero-specs">
+            <div><b>09+</b><span>Years in production</span></div>
+            <div><b>13</b><span>Finished jobs shown</span></div>
+            <div><b>5-AXIS</b><span>CNC / CAM capable</span></div>
+          </div>
           <div class="actions">
-            <a class="btn" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume</a>
-            <a class="btn ghost" href="https://www.linkedin.com/in/akhilesh-kola-b9832991" target="_blank" rel="noopener">LinkedIn profile</a>
+            <a class="btn" href="#work">See finished jobs</a>
+            <a class="btn ghost" href="#engage">Work with me</a>
+            <a class="btn ghost" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume</a>
           </div>
         </div>
-        <figure>
+        <figure class="hero-figure">
+          <div class="frame-label">JOB REF · TECH CAMPUS · 2024</div>
           <img src="img/hero.jpg" alt="Curved wood collaboration booth with fluted cladding in a sunlit office" width="1600" height="1180">
           <figcaption>Curved collaboration booth, one of eight built for a tech campus.</figcaption>
         </figure>
       </div>
-    </div>
+    </section>
 
     <section id="shop" aria-labelledby="shop-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-02</span> Shop-floor command</p>
         <h2 id="shop-title">Designed by someone who has built it</h2>
         <p class="lede">Most detailers learn construction from drawings. I learned it at the machine and the
           bench, working shoulder to shoulder with the people who cut, assemble and install. That shows up in
           every package I produce: fewer RFIs, fewer remakes, and parts that go together the way the drawing says.</p>
         <div class="expertise">
-          <div>
+          <article>
             <h3>Manufacturing-ready detailing</h3>
             <p>Parts broken down for how they will actually be made: nested for the CNC, sequenced for the
               wood shop, and drawn so the metal shop can cut, bend and weld without guessing.</p>
-          </div>
-          <div>
+          </article>
+          <article>
             <h3>Construction methods &amp; joinery</h3>
             <p>Dados, rabbets, dowels, cam locks, Roto locks, French cleats, knock-down connections and
               reinforced frames: chosen for strength, speed of assembly and how the piece ships and installs.</p>
-          </div>
-          <div>
+          </article>
+          <article>
             <h3>Materials &amp; thicknesses</h3>
             <p>Plywood, MDF, particleboard, solid wood, acrylic, aluminium and steel, each specified at the right
               thickness for its span, load and edge detail, with sheet yield and waste in mind.</p>
-          </div>
-          <div>
+          </article>
+          <article>
             <h3>Laminates, veneers &amp; finishes</h3>
             <p>HPL and melamine, wood veneer, vinyl wraps, paint and powder coat: balanced panels, edge banding,
               grain direction and finish build-up accounted for in every dimension.</p>
-          </div>
-          <div>
+          </article>
+          <article>
             <h3>Hardware &amp; integration</h3>
             <p>Hinges, slides, locks, levelling feet, hanging systems, LED channels, power and AV: located,
               blocked and accessible for install and service.</p>
-          </div>
-          <div>
+          </article>
+          <article>
             <h3>Tolerances &amp; fit</h3>
             <p>Material and machining tolerances, reveals, scribes, expansion gaps and site adjustment built in,
               so modules made in the shop fit real walls, floors and ceilings on site.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section id="areas" aria-labelledby="areas-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-03</span> Scope of work</p>
         <h2 id="areas-title">What I work on</h2>
         <p class="lede">Four kinds of work, one process: understand the design, model it, detail every part,
           and hand the shop something it can cut and install without guessing.</p>
         <div class="areas">
           <article class="area">
+            <p class="area-code">A-01</p>
             <h3>Architectural millwork</h3>
             <p>Curved booths, lattice ceilings, feature walls and lobby interiors for offices, hotels and landmark buildings, including a stadium monument torch and observation-deck ceilings.</p>
-            <a class="btn drawings-link" href="drawings.html#feature-cube-wall">See detailed drawings</a>
+            <a class="btn drawings-link" href="index.html#feature-cube-wall">See finished job</a>
           </article>
           <article class="area">
+            <p class="area-code">A-02</p>
             <h3>Store fixtures &amp; retail</h3>
             <p>Branch and store fit-outs, window displays, gondolas, cash desks and back walls, built as modular fixtures that ship flat and go up fast.</p>
-            <a class="btn drawings-link" href="drawings.html#experience-centre">See detailed drawings</a>
+            <a class="btn drawings-link" href="index.html#experience-centre">See finished job</a>
           </article>
           <article class="area">
+            <p class="area-code">A-03</p>
             <h3>Experiential marketing</h3>
             <p>Brand activations, interactive games, holiday photo experiences and event stages: pieces people walk into and play with, not just look at.</p>
-            <a class="btn drawings-link" href="drawings.html#f1-brand-activation">See detailed drawings</a>
+            <a class="btn drawings-link" href="index.html#f1-brand-activation">See finished job</a>
           </article>
           <article class="area">
+            <p class="area-code">A-04</p>
             <h3>Trade show exhibits</h3>
             <p>Island booths, pop-ups, demo stations, monitor towers, ramps and hanging signs for major tech, retail, energy, security, healthcare and hospitality shows across North America.</p>
-            <a class="btn drawings-link" href="drawings.html#luxury-popup">See detailed drawings</a>
+            <a class="btn drawings-link" href="index.html#luxury-popup">See finished job</a>
           </article>
         </div>
       </div>
@@ -133,14 +166,18 @@
 
     <section id="work" aria-labelledby="work-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-04</span> Finished jobs, then matching shop drawings</p>
         <h2 id="work-title">Finished jobs</h2>
-        <p class="lede">Every job below links to its shop drawings: click <strong>See detailed drawings</strong> under any project.</p>
+        <p class="lede">Every job below shows the finished photos first. Click <strong>See Detailed Drawings</strong>
+          under that job to open only the shop drawings that belong to those photos.</p>
+        <div class="filters" id="project-filters" role="toolbar" aria-label="Filter finished jobs"></div>
         <div id="projects" class="projects"></div>
       </div>
     </section>
 
     <section id="experience" aria-labelledby="experience-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-05</span> Career path</p>
         <h2 id="experience-title">Experience</h2>
         <p class="lede">From the shop floor to the design team.</p>
         <ol class="timeline">
@@ -182,6 +219,7 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-06</span> Tools &amp; machines</p>
         <h2 id="skills-title">Skills &amp; software</h2>
         <p class="lede">Design intent to cut list: I model it, detail it, program it and know how it runs on the machine.</p>
         <div class="skills">
@@ -221,6 +259,7 @@
 
     <section id="education" aria-labelledby="education-title">
       <div class="wrap">
+        <p class="kicker"><span>SPEC-07</span> Credentials</p>
         <h2 id="education-title">Education</h2>
         <div class="edu">
           <div><strong>Supply Chain Management</strong><p>Post-graduate, St. Lawrence College</p></div>
@@ -231,30 +270,83 @@
       </div>
     </section>
 
-    <section id="contact" class="contact" aria-labelledby="contact-title">
+    <section id="engage" class="engage" aria-labelledby="engage-title">
       <div class="wrap">
-        <h2 id="contact-title">Let’s build something</h2>
+        <p class="kicker"><span>SPEC-08</span> Engagement</p>
+        <h2 id="engage-title">Work with me</h2>
         <p class="lede">Hiring a designer or detailer, or need shop drawings and CNC programs for a project?
-          Download my resume or reach me on LinkedIn.</p>
-        <div class="actions">
-          <a class="btn" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume (PDF)</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/akhilesh-kola-b9832991" target="_blank" rel="noopener">LinkedIn profile</a>
-          <a class="btn ghost" href="mailto:akhil7232tinku@gmail.com">Email me</a>
+          I take work from design intent through cut-ready packages the shop can build.</p>
+        <div class="engage-grid">
+          <article>
+            <p class="area-code">E-01</p>
+            <h3>Architectural millwork &amp; store fixture engineering</h3>
+            <p>Production design and shop drawings for booths, ceilings, feature walls, gondolas, cash desks and full store fit-outs, detailed for how the parts are cut, shipped and installed.</p>
+          </article>
+          <article>
+            <p class="area-code">E-02</p>
+            <h3>Trade show &amp; experiential fabrication drawings</h3>
+            <p>Island booths, pop-ups, activations, ramps, monitor towers and stages, exploded down to frames, connectors, lighting and hardware so the floor crew is not guessing.</p>
+          </article>
+          <article>
+            <p class="area-code">E-03</p>
+            <h3>CNC / CAM programming packages</h3>
+            <p>SWOOD, WoodWOP, AlphaCAM, MasterCAM and CAMWorks programs for 5-axis and 3-axis routers, plus waterjet and laser work, with cut lists and BOMs the shop can run.</p>
+          </article>
+        </div>
+        <div class="contact-panel" id="contact">
+          <div>
+            <h3>Let’s build something</h3>
+            <p>Download my resume, copy my email, or reach me on LinkedIn.</p>
+            <p class="email-line"><a href="mailto:akhil7232tinku@gmail.com">akhil7232tinku@gmail.com</a></p>
+          </div>
+          <div class="actions">
+            <button class="btn" type="button" id="copy-email" data-email="akhil7232tinku@gmail.com">Copy email</button>
+            <a class="btn ghost" href="mailto:akhil7232tinku@gmail.com">Email me</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/akhilesh-kola-b9832991" target="_blank" rel="noopener">LinkedIn profile</a>
+            <a class="btn ghost" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume (PDF)</a>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
-    <button type="button" id="lightbox-close">Close</button>
-    <figure>
-      <img id="lightbox-img" alt="">
+  <div class="drawer" id="drawing-drawer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer-head">
+        <div>
+          <p class="kicker" id="drawer-kicker"><span>DWG</span> Matching shop drawings</p>
+          <h2 id="drawer-title">Shop drawings</h2>
+          <p class="drawer-note" id="drawer-note"></p>
+        </div>
+        <button type="button" class="btn ghost" id="drawer-close">Close drawings</button>
+      </header>
+      <div class="drawer-photos" id="drawer-photos" aria-label="Finished photos for this job"></div>
+      <div class="drawer-sheets" id="drawer-sheets"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-bar">
       <p id="lightbox-caption"></p>
-    </figure>
+      <div class="lightbox-tools">
+        <button type="button" id="lb-prev" aria-label="Previous image">Prev</button>
+        <button type="button" id="lb-next" aria-label="Next image">Next</button>
+        <button type="button" id="lb-zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="lb-zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="lb-reset" aria-label="Reset view">Reset</button>
+        <button type="button" id="lightbox-close">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-img" alt="">
+    </div>
+    <p class="lightbox-hint">Wheel or pinch to zoom · drag to pan · arrows to change sheets · Esc to close</p>
   </div>
 
   <footer class="site-footer">
-    <div class="wrap">Akhilesh Kola, Ontario, Canada</div>
+    <div class="wrap">Akhilesh Kola, Ontario, Canada · <a href="mailto:akhil7232tinku@gmail.com">akhil7232tinku@gmail.com</a></div>
   </footer>
 
   <script src="js/projects.js"></script>
