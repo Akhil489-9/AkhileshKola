@@ -3,20 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Drawings, Akhilesh Kola</title>
-  <meta name="description" content="Shop drawings and 3D CAD models by project and production designer Akhilesh Kola.">
+  <title>Shop drawings, Akhilesh Kola</title>
+  <meta name="description" content="Shop drawings paired with the finished photos of each job by project and production designer Akhilesh Kola.">
+  <script>
+    (function () {
+      var path = location.pathname;
+      if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) path += "/";
+      var base = path.replace(/\/[^/]*$/, "/");
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-show="drawing model">
+<body data-page="drawings">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">Akhilesh Kola</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="index.html">Profile</a>
-        <a href="drawings.html" aria-current="page">Drawings</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AK</span>
+        <span>
+          <strong>Akhilesh Kola</strong>
+          <small>CNC floor to design desk</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html#work">Finished jobs</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#engage">Work with me</a>
       </nav>
       <div class="header-actions">
         <a class="btn small" href="resume/Akhilesh-Kola-Resume.pdf" download>Resume</a>
@@ -25,46 +46,79 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section id="work" class="first" aria-labelledby="work-title">
       <div class="wrap">
-        <h1 id="work-title" class="page-title">Drawings</h1>
-        <p class="lede">Shop drawings and 3D models from my own production packages: the part of the job
-          that turns a design into something a shop can cut, assemble and install. Pick a job below to see its drawings and the
-          software it was drawn in. Title blocks are blurred to keep client details private;
-          click any sheet to see it full size.</p>
-        <div class="tabbar" id="tabbar">
-          <a class="btn back-btn" id="back-to-photos" href="index.html#work">Back to finished photos</a>
-          <nav class="job-tabs" role="tablist" aria-label="Jobs" id="job-tabs"></nav>
-        </div>
+        <p class="kicker"><span>DWG</span> Photos first, then that job’s sheets</p>
+        <h1 id="work-title" class="page-title">Shop drawings</h1>
+        <p class="lede">Each job keeps its finished photos first. Open <strong>See Detailed Drawings</strong>
+          to inspect only the shop drawings that belong to that job. Title blocks are blurred to keep client details private;
+          click any sheet to zoom in on callouts.</p>
+        <p class="back-link"><a class="btn ghost" href="index.html#work">Back to finished photos</a></p>
+        <div class="filters" id="project-filters" role="toolbar" aria-label="Filter jobs"></div>
         <div id="projects" class="projects"></div>
       </div>
     </section>
 
-    <section id="contact" class="contact" aria-labelledby="contact-title">
+    <section id="engage" class="engage" aria-labelledby="engage-title">
       <div class="wrap">
-        <h2 id="contact-title">Let’s build something</h2>
+        <p class="kicker"><span>SPEC-08</span> Engagement</p>
+        <h2 id="engage-title">Work with me</h2>
         <p class="lede">Hiring a designer or detailer, or need shop drawings and CNC programs for a project?
           Download my resume or reach me on LinkedIn.</p>
-        <div class="actions">
-          <a class="btn" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume (PDF)</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/akhilesh-kola-b9832991" target="_blank" rel="noopener">LinkedIn profile</a>
-          <a class="btn ghost" href="mailto:akhil7232tinku@gmail.com">Email me</a>
+        <div class="contact-panel" id="contact">
+          <div>
+            <h3>Let’s build something</h3>
+            <p class="email-line"><a href="mailto:akhil7232tinku@gmail.com">akhil7232tinku@gmail.com</a></p>
+          </div>
+          <div class="actions">
+            <button class="btn" type="button" id="copy-email" data-email="akhil7232tinku@gmail.com">Copy email</button>
+            <a class="btn ghost" href="mailto:akhil7232tinku@gmail.com">Email me</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/akhilesh-kola-b9832991" target="_blank" rel="noopener">LinkedIn profile</a>
+            <a class="btn ghost" href="resume/Akhilesh-Kola-Resume.pdf" download>Download resume (PDF)</a>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
-    <button type="button" id="lightbox-close">Close</button>
-    <figure>
-      <img id="lightbox-img" alt="">
+  <div class="drawer" id="drawing-drawer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer-head">
+        <div>
+          <p class="kicker" id="drawer-kicker"><span>DWG</span> Matching shop drawings</p>
+          <h2 id="drawer-title">Shop drawings</h2>
+          <p class="drawer-note" id="drawer-note"></p>
+        </div>
+        <button type="button" class="btn ghost" id="drawer-close">Close drawings</button>
+      </header>
+      <div class="drawer-photos" id="drawer-photos" aria-label="Finished photos for this job"></div>
+      <div class="drawer-sheets" id="drawer-sheets"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-bar">
       <p id="lightbox-caption"></p>
-    </figure>
+      <div class="lightbox-tools">
+        <button type="button" id="lb-prev" aria-label="Previous image">Prev</button>
+        <button type="button" id="lb-next" aria-label="Next image">Next</button>
+        <button type="button" id="lb-zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="lb-zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="lb-reset" aria-label="Reset view">Reset</button>
+        <button type="button" id="lightbox-close">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-img" alt="">
+    </div>
+    <p class="lightbox-hint">Wheel or pinch to zoom · drag to pan · arrows to change sheets · Esc to close</p>
   </div>
 
   <footer class="site-footer">
-    <div class="wrap">Akhilesh Kola, Ontario, Canada</div>
+    <div class="wrap">Akhilesh Kola, Ontario, Canada · <a href="mailto:akhil7232tinku@gmail.com">akhil7232tinku@gmail.com</a></div>
   </footer>
 
   <script src="js/projects.js"></script>
